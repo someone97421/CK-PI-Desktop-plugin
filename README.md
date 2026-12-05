@@ -1,10 +1,12 @@
 # 这是一个助手 · 插件下载
 
-**[下载最新版插件（`.piplug`）](https://github.com/someone97421/CK-PI-Desktop-plugin/releases/tag/plugins-latest)** · [应用安装与插件源码](https://github.com/someone97421/CK-PI-Desktop#内置与可选插件)
+**[下载最新版插件（`.piplug`）](https://github.com/someone97421/CK-PI-Desktop-plugin/releases/tag/plugins-latest)** · **[下载桌面应用](https://github.com/someone97421/CK-PI-Desktop/releases)** · [返回源码仓库](https://github.com/someone97421/CK-PI-Desktop)
+
+本仓库负责插件介绍与下载；源码、开发说明和[插件打包指引](https://github.com/someone97421/CK-PI-Desktop#内置与可选插件)在主仓库。
 
 1. 先安装兼容版本的「这是一个助手」。已有内置插件通常不用再导入；默认关闭的插件可以直接在设置里启用。
 2. 下载需要的 `.piplug`，在应用的「设置 → 插件」中导入，然后按提示启用和授权。Computer Use 请选对应平台；Windows 版和 Mac 版不能同时安装。
-3. 发布页列出包的版本、平台和 SHA-256。这个仓库只放下载包；源码和问题反馈都在 [CK-PI-Desktop](https://github.com/someone97421/CK-PI-Desktop)。
+3. 发布页列出各包的版本、平台和 SHA-256 校验值。
 
 ## 随应用内置
 
