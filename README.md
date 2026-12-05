@@ -29,6 +29,6 @@
 | [Canvas Bridge](https://github.com/someone97421/CK-PI-Desktop/tree/main/plugins/canvas-bridge)（`local.canvas-bridge`） | 把画布接到右侧面板，引用画布节点、截取视口并调用画布工具。 | 手动导入；需要可以连接的画布服务。 |
 | [ZCode Pool](https://github.com/someone97421/CK-PI-Desktop/tree/main/plugins/zcode-pool)（`local.zcode-pool`） | 通过官方客户端复用本机 ZCode 登录，连接 Start Plan 模型。 | 手动导入；需要 Node.js 22 或更高版本、ZCode 和有效登录。详见插件说明。 |
 | [Computer Use · Windows](https://github.com/someone97421/CK-PI-Desktop/tree/main/plugins/computer-use-win)（`cn.star.computer-use`） | 控制 Windows 桌面应用，附带 Office 操作技能、应用允许列表与急停。 | 下载带 `win-x64` 的包；已内置离线驱动，不用另装。 |
-| [Computer Use · macOS](https://github.com/someone97421/CK-PI-Desktop/tree/main/plugins/computer-use-mac)（同一 ID） | 控制 macOS 桌面应用，支持 Apple Silicon 和 Intel。 | 由 macOS 上构建后单独发布；有 `mac-universal` 附件时才可下载，勿用 Windows 包替代。 |
+| [Computer Use · macOS](https://github.com/someone97421/CK-PI-Desktop/tree/main/plugins/computer-use-mac)（同一 ID） | 控制 macOS 桌面应用，支持 Apple Silicon 和 Intel。 | 下载带 `mac-universal` 的包，Apple Silicon 与 Intel 通用；已内置离线签名驱动。首次使用按插件面板引导开启辅助功能和屏幕录制权限，勿用 Windows 包替代。 |
 
 Windows 和 Mac 的 Computer Use 各只保留一版，其余插件各保留一个最新版。新包上传并核对成功后才替换旧包，和主程序安装包发布互不影响。
